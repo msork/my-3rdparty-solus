@@ -1,0 +1,48 @@
+<?xml version="1.0" ?>
+<!DOCTYPE PISI SYSTEM "https://getsol.us/standard/pisi-spec.dtd">
+<PISI>
+    <Source>
+        <Name>epic-games-launcher</Name>
+        <Packager>
+            <Name>Maxim Sorkin</Name>
+            <Email>msork.uni2004@gmail.com</Email>
+        </Packager>
+        <Summary>Epic Games Launcher</Summary>
+        <Description>Download, install, and play games from the Epic Games Store.</Description>
+        <License>(c) 2026 Epic Games, Inc. All rights reserved.</License>
+        <Archive sha1sum="a973c12a8477acbdc284095cea2a793cc7f2b2b2" type="binary">https://launcher-public-service-prod06.ol.epicgames.com/launcher/api/installer/download/EpicGamesLauncher-x86_64.deb</Archive>
+
+        <BuildDependencies>
+            <Dependency>binutils</Dependency>
+            <Dependency>libxscrnsaver</Dependency>
+        </BuildDependencies>
+    </Source>
+
+    <Package>
+        <Name>epic-games-launcher</Name>
+        <Files>
+            <Path fileType="executable">/usr/bin</Path>
+            <Path fileType="data">/usr/lib/epic-games-launcher</Path>
+            <Path fileType="data">/usr/share/applications</Path>
+            <Path fileType="data">/usr/share/icons/hicolor</Path>
+        </Files>
+        <RuntimeDependencies>
+            <Dependency>libwebkit-gtk41</Dependency>
+            <Dependency>libgtk-3</Dependency>
+            <Dependency>libayatana-appindicator</Dependency>
+        </RuntimeDependencies>
+
+    </Package>
+
+    <History>
+        
+        <Update release="1">
+            <Date>11-05-2026</Date>
+            <Version>0.112.0</Version>
+            <Comment>Add epic-games-launcher to repo</Comment>
+            <Name>Maxim Sorkin</Name>
+            <Email>msork.uni2004@gmail.com</Email>
+        </Update>
+
+    </History>
+</PISI>
