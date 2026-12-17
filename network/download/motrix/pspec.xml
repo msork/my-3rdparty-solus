@@ -1,0 +1,54 @@
+<?xml version="1.0" ?>
+<!DOCTYPE PISI SYSTEM "https://getsol.us/standard/pisi-spec.dtd">
+<PISI>
+    <Source>
+        <Name>motrix</Name>
+        <Packager>
+            <Name>Maxim Sorkin</Name>
+            <Email>msork.uni2004@gmail.com</Email>
+        </Packager>
+        <Summary>Full-featured download manager</Summary>
+        <Description>Motrix is a full-featured download manager that supports HTTP, FTP, BitTorrent and Magnet downloads.</Description>
+        <License>MIT</License>
+        <Archive sha1sum="95ca67014bf3a40835f99cdae4626c16acd2d682" type="binary">https://github.com/agalwood/Motrix/releases/download/v2.6.1/Motrix_2.6.1_amd64.deb</Archive>
+
+        <BuildDependencies>
+            <Dependency>binutils</Dependency>
+            <Dependency>libxscrnsaver</Dependency>
+        </BuildDependencies>
+    </Source>
+
+    <Package>
+        <Name>motrix</Name>
+        <Files>
+            <Path fileType="executable">/usr/bin</Path>
+            <Path fileType="doc">/usr/share/doc</Path>
+            <Path fileType="data">/opt</Path>
+            <Path fileType="data">/usr/share/applications</Path>
+            <Path fileType="data">/usr/share/icons</Path>
+            <Path fileType="data">/usr/share/mime</Path>
+        </Files>
+        <RuntimeDependencies>
+            <Dependency>libgtk-3</Dependency>
+            <Dependency>libnotify</Dependency>
+            <Dependency>libnss</Dependency>
+            <Dependency>libxscrnsaver</Dependency>
+            <Dependency>libxtst</Dependency>
+            <Dependency>xdg-utils</Dependency>
+            <Dependency>at-spi2</Dependency>
+            <Dependency>util-linux</Dependency>
+            <Dependency>libsecret</Dependency>
+        </RuntimeDependencies>
+
+    </Package>
+
+    <History>
+        <Update release="1">
+            <Date>12-17-2026</Date>
+            <Version>2.6.1</Version>
+            <Comment>Add motrix to repo</Comment>
+            <Name>Maxim Sorkin</Name>
+            <Email>msork.uni2004@gmail.com</Email>
+        </Update>
+    </History>
+</PISI>
