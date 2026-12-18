@@ -1,0 +1,72 @@
+<?xml version="1.0" ?>
+<!DOCTYPE PISI SYSTEM "https://getsol.us/standard/pisi-spec.dtd">
+<PISI>
+    <Source>
+        <Name>floorp</Name>
+        <Homepage>https://floorp.app/</Homepage>
+        <Packager>
+            <Name>Maxim Sorkin</Name>
+            <Email>msork.uni2004@gmail.com</Email>
+        </Packager>
+        <Summary>Ablaze Floorp</Summary>
+        <Description> Ablaze Floorp</Description>
+        <License>MPL-2.0</License>
+        <Archive sha1sum="23d36e8ad6d21c608701fce83e147e1d898e3e01" type="binary">https://github.com/Floorp-Projects/Floorp/releases/latest/download/floorp-12.21.6.deb</Archive>
+
+        <BuildDependencies>
+            <Dependency>libxscrnsaver</Dependency>
+            <Dependency>gconf</Dependency>
+            <Dependency>binutils</Dependency>
+        </BuildDependencies>
+    </Source>
+
+    <Package>
+        <Name>floorp</Name>
+        <Icon>floorp</Icon>
+        <Files>
+            <Path fileType="executable">/usr/bin</Path>
+            <Path fileType="data">/usr/lib/floorp</Path>
+            <Path fileType="data">/usr/share/applications</Path>
+            <Path fileType="data">/usr/share/icons</Path>
+            <Path fileType="doc">/usr/share/doc</Path>
+            <Path fileType="man">/usr/share/man</Path>
+        </Files>
+        <RuntimeDependencies>
+            <Dependency>alsa-lib</Dependency>
+            <Dependency>at-spi2</Dependency>
+            <Dependency>dbus</Dependency>
+            <Dependency>fontconfig</Dependency>
+            <Dependency>freetype2</Dependency>
+            <Dependency>gdk-pixbuf</Dependency>
+            <Dependency>glib2</Dependency>
+            <Dependency>glibc</Dependency>
+            <Dependency>libcairo</Dependency>
+            <Dependency>libgcc</Dependency>
+            <Dependency>libgtk-3</Dependency>
+            <Dependency>libnspr</Dependency>
+            <Dependency>libnss</Dependency>
+            <Dependency>libstdc++</Dependency>
+            <Dependency>libx11</Dependency>
+            <Dependency>libxcb</Dependency>
+            <Dependency>libxcomposite</Dependency>
+            <Dependency>libxcursor</Dependency>
+            <Dependency>libxdamage</Dependency>
+            <Dependency>libxext</Dependency>
+            <Dependency>libxfixes</Dependency>
+            <Dependency>libxi</Dependency>
+            <Dependency>libxrandr</Dependency>
+            <Dependency>libxrender</Dependency>
+            <Dependency>pango</Dependency>
+        </RuntimeDependencies>
+    </Package>
+
+    <History>
+        <Update release="1">
+            <Date>12-17-2026</Date>
+            <Version>12.21.6</Version>
+            <Comment>Add floorp to repositories</Comment>
+            <Name>Maxim Sorkin</Name>
+            <Email>msork.uni2004@gmail.com</Email>
+        </Update>
+    </History>
+</PISI>

@@ -3,7 +3,7 @@ My 3rd Party Packages for Solus
 
 This repo contains the build files required to create some 3rd-party eopkg packages.
 
-For more information about 3rd party applications in Solus, visit our Help Center page at https://help.getsol.us/docs/user/software/third-party/.
+For more information about 3rd party applications in Solus, visit the official Solus Help Center page at https://help.getsol.us/docs/user/software/third-party/.
 
 ## Installing Packages (easy method)
 
