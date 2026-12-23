@@ -5,7 +5,7 @@ sudo rm -rf ~/Downloads/motrix-updater
 mkdir -p ~/Downloads/motrix-updater
 cd ~/Downloads/motrix-updater
 
-VERSION=2.6.1
+VERSION=2.7.2
 
 # COPY SCRIPT AND FILES
 wget 'https://raw.githubusercontent.com/msork/my-3rdparty-solus/refs/heads/main/scripts/ep-update.py' -O ep-update.py
@@ -14,7 +14,7 @@ wget 'https://raw.githubusercontent.com/msork/my-3rdparty-solus/refs/heads/main/
 
 # RUN SCRIPT
 chmod +x ep-update.py
-./ep-update.py $VERSION https://github.com/agalwood/Motrix/releases/download/v2.6.1/Motrix_2.6.1_amd64.deb
+./ep-update.py $VERSION https://github.com/agalwood/Motrix/releases/latest/download/Motrix_${VERSION}_amd64.deb
 
 # BUILD AND INSTALL EOPKG
 sudo eopkg.py bi --ignore-safety pspec.xml

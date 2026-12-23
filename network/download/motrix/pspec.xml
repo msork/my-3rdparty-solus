@@ -10,7 +10,7 @@
         <Summary>Full-featured download manager</Summary>
         <Description>Motrix is a full-featured download manager that supports HTTP, FTP, BitTorrent and Magnet downloads.</Description>
         <License>MIT</License>
-        <Archive sha1sum="95ca67014bf3a40835f99cdae4626c16acd2d682" type="binary">https://github.com/agalwood/Motrix/releases/download/v2.6.1/Motrix_2.6.1_amd64.deb</Archive>
+        <Archive sha1sum="b691880b1299d520ae1e679e8623ab737615b8d5" type="binary">https://github.com/agalwood/Motrix/releases/latest/download/Motrix_2.7.2_amd64.deb</Archive>
 
         <BuildDependencies>
             <Dependency>binutils</Dependency>
@@ -43,6 +43,14 @@
     </Package>
 
     <History>
+        <Update release="2">
+            <Date>12-23-2026</Date>
+            <Version>2.7.2</Version>
+            <Comment>Update motrix to 2.7.2</Comment>
+            <Name>Maxim Sorkin</Name>
+            <Email>msork.uni2004@gmail.com</Email>
+        </Update>
+    
         <Update release="1">
             <Date>12-17-2026</Date>
             <Version>2.6.1</Version>
